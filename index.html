@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Ali Mohamed" />
+    <meta
+      name="description"
+      content="HAPPY 12|12 - A Special Day For Ali & Tota"
+    />
+
+    <meta name="theme-color" content="#100609" />
+
+    <title>HAPPY 12|12 | ALI × TOTA</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- =================================
+         BACKGROUND EFFECTS
+    ================================== -->
+
+    <div class="background-effects">
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+
+      <div class="particles" id="particles"></div>
+
+      <div class="floating-hearts" id="floatingHearts"></div>
+
+      <div class="rose-petals" id="rosePetals"></div>
+    </div>
+
+    <!-- =================================
+         LOGIN SCREEN
+    ================================== -->
+
+    <section class="login-screen" id="loginScreen">
+      <div class="login-card">
+        <!-- LOGO -->
+
+        <div class="login-logo">
+          <span>ALI</span>
+
+          <i class="fa-solid fa-heart"></i>
+
+          <span>TOTA</span>
+        </div>
+
+        <!-- DECORATION -->
+
+        <div class="login-decoration">
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <!-- TITLE -->
+
+        <div class="login-heading">
+          <span class="subtitle">A SPECIAL DAY FOR US</span>
+
+          <h1>
+            HAPPY
+            <span>12|12</span>
+          </h1>
+
+          <p>Every moment becomes special when it's with you.</p>
+        </div>
+
+        <!-- DIVIDER -->
+
+        <div class="login-divider">
+          <span></span>
+
+          <i class="fa-solid fa-heart"></i>
+
+          <span></span>
+        </div>
+
+        <!-- LOGIN FORM -->
+
+        <form class="login-form" id="loginForm">
+          <label for="password"> كلمة المرور الخاصة بنا </label>
+
+          <div class="password-box">
+            <i class="fa-solid fa-lock lock-icon"></i>
+
+            <input
+              type="password"
+              id="password"
+              placeholder="اكتبي كلمة المرور..."
+              autocomplete="off"
+              required
+            />
+
+            <button
+              type="button"
+              class="toggle-password"
+              id="togglePassword"
+              aria-label="إظهار كلمة المرور"
+            >
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+
+          <button type="submit" class="login-btn">
+            <span>ادخلي حكايتنا</span>
+
+            <i class="fa-solid fa-heart"></i>
+          </button>
+
+          <p class="login-error" id="loginError"></p>
+        </form>
+
+        <!-- FOOTER -->
+
+        <div class="login-footer">
+          <i class="fa-solid fa-heart"></i>
+
+          <span>MADE WITH LOVE</span>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+         MAIN WEBSITE
+    ================================== -->
+
+    <main class="main-website" id="mainWebsite" hidden>
+      <!-- NAVBAR -->
+
+      <header class="header">
+        <nav class="navbar">
+          <a href="#" class="nav-logo"> ALI <span>×</span> TOTA </a>
+
+          <div class="nav-links">
+            <a href="#home">الرئيسية</a>
+
+            <a href="#message">رسالتنا</a>
+
+            <a href="#memories">ذكرياتنا</a>
+          </div>
+
+          <button class="music-btn" id="musicBtn">
+            <i class="fa-solid fa-volume-high"></i>
+          </button>
+        </nav>
+      </header>
+
+      <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="hero-subtitle"> ✦ A DAY TO REMEMBER ✦ </span>
+
+          <h1>
+            HAPPY
+            <span>12|12</span>
+          </h1>
+
+          <div class="hero-heart">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+
+          <h2>إلى توتا ❀</h2>
+
+          <p>
+            بعض الأيام تمر عادية، وبعض الأيام تصبح ذكرى جميلة لا تُنسى أبدًا.
+          </p>
+
+          <a href="#message" class="hero-btn">
+            اكتشفي رسالتك
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- =================================
+     01 - DATE COUNTER
+================================== -->
+
+      <section class="date-section">
+        <div class="section-heading">
+          <span>كل ثانية بتقرّبنا من ذكرى أجمل</span>
+
+          <h2>12 | 12 | 2026</h2>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="countdown" id="countdown">
+          <div class="countdown-item">
+            <strong id="countDays">00</strong>
+            <span>يوم</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="countHours">00</strong>
+            <span>ساعة</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="countMinutes">00</strong>
+            <span>دقيقة</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="countSeconds">00</strong>
+            <span>ثانية</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================
+     02 - TYPING MESSAGE
+================================== -->
+
+      <section class="typing-section">
+        <div class="section-heading">
+          <span>A MESSAGE FOR YOU</span>
+
+          <h2>كلمات من القلب</h2>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="typing-card">
+          <i class="fa-solid fa-envelope-open-text"></i>
+
+          <h3>إلى توتا ❀</h3>
+
+          <p id="typingText"></p>
+
+          <span class="typing-cursor">|</span>
+
+          <div class="typing-signature">WITH LOVE, ALI</div>
+        </div>
+      </section>
+
+      <!-- =================================
+     03 - SURPRISE SECTION
+================================== -->
+
+      <section class="surprise-section">
+        <div class="surprise-card">
+          <div class="surprise-icon">
+            <i class="fa-solid fa-gift"></i>
+          </div>
+
+          <span>A LITTLE SURPRISE</span>
+
+          <h2>عندي ليكي مفاجأة صغيرة</h2>
+
+          <p>في حاجة جميلة مستنياكي.. اضغطي واكتشفيها.</p>
+
+          <button class="surprise-btn" id="surpriseBtn">
+            <span>اكتشفي المفاجأة</span>
+
+            <i class="fa-solid fa-heart"></i>
+          </button>
+
+          <div class="surprise-message" id="surpriseMessage">
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>أنتِ جزء جميل من حكايتي ♡</h3>
+
+            <p>
+              يمكن الهدية مجرد موقع صغير، لكن الفكرة إن اليوم ده يبقى ذكرى جميلة
+              نرجعلها ونفتكرها بابتسامة.
+            </p>
+
+            <span>FOREVER SPECIAL ❀</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================
+     04 - ROSES SECTION
+================================== -->
+
+      <section class="roses-section">
+        <div class="section-heading">
+          <span>FLOWERS FOR YOU</span>
+
+          <h2>ورود مخصوصة ليكي</h2>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="roses-container">
+          <div class="rose-item">
+            <div class="rose">🌹</div>
+
+            <h3>وردة حب</h3>
+
+            <p>لأنك تستحقين أجمل الأشياء.</p>
+          </div>
+
+          <div class="rose-item">
+            <div class="rose">🥀</div>
+
+            <h3>ذكرى جميلة</h3>
+
+            <p>لكل لحظة حلوة مكان في القلب.</p>
+          </div>
+
+          <div class="rose-item">
+            <div class="rose">💐</div>
+
+            <h3>باقة السعادة</h3>
+
+            <p>أتمنى ليكي أيام كلها فرحة.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================
+     05 - CELEBRATION
+================================== -->
+
+      <div class="celebration" id="celebration"></div>
+      <!-- =================================
+             MESSAGE SECTION
+        ================================== -->
+
+      <section class="message-section" id="message">
+        <div class="section-heading">
+          <span>FROM MY HEART</span>
+
+          <h2>رسالة خاصة ليكي</h2>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="message-card">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+
+          <p>
+            عايزك تكوني عارفه اني بحبكگ ♥️🌎وبحب هزارك وبحب ضحگتگ . بموت فيكي
+            والله 🌎♥️انتي حياتي♥️🌎 ونتي عمري انتي نجمه⭐🥹 وقعت من السماا
+            ودخلت جوه قلبي♥️⚡ بحب اقضي وقتي معاكي انتي وخده كل وقتي وكل
+            تفكيري♥️⭐🔥 ومش هحب حد قدگ ولا هحب بعدگ♥️ انتي جنتي الحلوه الي بهرب
+            من العالم كله معاها 🥺♥️ عشان ابقي معاكي وبس💗 ربنا يخليكي ليا
+            وميحرمنيش منك ابداا يروح قلبي♥️ عارف اني سعات بزعلك بس والله غصب
+            عني💞 مش عايزك تزعلي مني ابدأ🥹 الثانيه الي بتغيبي فيهاا عني بيبقا
+            اليوم ملوش لازمه♥️ من غيرگ انتي الي بتحلي وقتي لما اكون تعبان مش
+            بلاقي حد غيرك اتكلم معاه ♥️🌚بحبك ينبض قلبي 🤤 كل نبضه فقلبي بتنبض
+            باسمك انتي ♥️ بحبك يقلب بابا وبموت فيكي انتي حاجه كده صعب تتوصف ولا
+            كلام الدنيا كله هيوصفگ♥️💍 عشان مفيش ملاك بيتوصف مهما اتكلمت مش هعرف
+            اوصف نقطه من حبي ليكي♥️🔥 انتي كل حياتي ربنا يخليكي وميحرمنيش منك
+            ابدا تبقى ايامنا كلها فرح وسعاده🤤♥️ علشان نبقي مع بعض دايما وحبنا
+            لبعض میروحش ابدا 🌎♥️بحبك يا نور عيني أحبكي حباً عظيماً لا يعلم به
+            أحداً سوى الله وانا و قلبي .. انتي نور عيني والله🥺🤍 انا بحبك اوووي
+            ♥️ بحبك علشان معرفتش الحب الا معاكي🥺 بحبك علشان انتي اكثر واحده
+            فهماني في الدنيا دي ♥️بحبك علشان انتي اغلي حاجة عندي في الدنيا دي🥹
+            بحبك لان اول مره قلبي يدق مع حد كنت انتي الحد دا 😌بحبك علشان انت
+            حبيبتي ال مفيش حد هيحبها قدي بحبك علشان نفسي نفضل مع بعض دايما🥹
+            بحبك علشان انتي قلبي وروحي وعشقي و كل حياتي🌎🥺 بحبك علشان انتي
+            النفس اللي بتنفسه💘 بحبك علشان مهما حصل بنا بتسامحيني 🌚 بحبك علشان
+            انتي عنيا اللي بشوف بيها 🤭♥️بحبك علشان مفيش مخلوقة غيرك تملئ
+            عنيا🥺🤭 بحبك علشان انتي الوحيده اللي بكلمه منك بتفرحني🥹💘 بحبك
+            علشان مقدرش محبكيش اصلا 😂♥️بحبك علشان مقدرش ابعد عنك ومقدرش اتخيل
+            حياتي مع حد غيرك🥺 بحبك علشان مينفعش يعدي يوم واحد من غير ما
+            اكلمك🤭♥️ انا بموت فيكي ربنا يديمك نعمه في حياتي يا قلبي انتي
+            ويجعلنا مع ببعض يارب ديما
+          </p>
+
+          <span>WITH LOVE, ALI ❤️</span>
+        </div>
+      </section>
+
+      <!-- =================================
+             MEMORIES SECTION
+        ================================== -->
+
+      <section class="memories-section" id="memories">
+        <div class="section-heading">
+          <span>OUR SPECIAL MOMENTS</span>
+
+          <h2>حكايتنا مستمرة</h2>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="memories-card">
+          <i class="fa-solid fa-infinity"></i>
+
+          <h3>ALI × TOTA</h3>
+
+          <p>أجمل الحكايات هي التي تستحق أن تستمر.</p>
+
+          <span>12 . 12 . 2026</span>
+        </div>
+      </section>
+
+      <!-- =================================
+             FOOTER
+        ================================== -->
+
+      <footer class="footer">
+        <div class="footer-logo">ALI <span>×</span> TOTA</div>
+
+        <p>A LITTLE WEBSITE, A SPECIAL MEMORY.</p>
+
+        <div class="footer-heart">
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <span class="copyright"> © 2026 | MADE WITH LOVE BY ALI </span>
+      </footer>
+    </main>
+
+    <!-- =================================
+         BACK TO TOP
+    ================================== -->
+
+    <button class="back-to-top" id="backToTop">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- =================================
+         MUSIC
+    ================================== -->
+
+    <audio id="backgroundMusic" loop preload="auto">
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
